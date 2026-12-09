@@ -6,11 +6,11 @@ Full details regarding the Node.js release schedule are available on GitHub.
 Looking for the latest release of a version branch?
 Node.js | Codename | First released | Last updated | Status |
 v27 | - | Oct 29, 2026 | Nov 25, 2026 | Alpha | Details
-v26 | Lithium | May 05, 2026 | Nov 30, 2026 | LTS | Details
+v26 | Lithium | May 05, 2026 | Dec 07, 2026 | LTS | Details
 v25 | - | Oct 15, 2025 | Mar 31, 2026 | EOL | Details
-v24 | Krypton | May 06, 2025 | Nov 30, 2026 | LTS | Details
+v24 | Krypton | May 06, 2025 | Dec 07, 2026 | LTS | Details
 v23 | - | Oct 16, 2024 | May 14, 2025 | EOL | Details
-v22 | Jod | Apr 24, 2024 | Nov 11, 2026 | LTS | Details
+v22 | Jod | Apr 24, 2024 | Dec 07, 2026 | LTS | Details
 v21 | - | Oct 17, 2023 | Apr 10, 2024 | EOL | Details
 v20 | Iron | Apr 17, 2023 | Mar 24, 2026 | EOL | Details
 v19 | - | Oct 17, 2022 | Apr 10, 2023 | EOL | Details

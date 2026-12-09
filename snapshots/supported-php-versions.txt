@@ -1,14 +1,15 @@
+Balcan PHP 2027
 Supported Versions
 Each release branch of PHP is fully supported for two years from its initial stable release. During this period, bugs and security issues that have been reported are fixed and are released in regular point releases.
 After this two year period of active support, each branch is then supported for two additional years for critical security issues only. Releases during this period are made on an as-needed basis: there may be multiple point releases, or none, depending on the number of reports.
 Once the four years of support are completed, the branch reaches its end of life and is no longer supported. A table of end of life branches is available.
 Currently Supported Versions
 Branch | Initial Release | Active Support Until | Security Support Until | Notes
-8.2 | 8 Dec 2022 | 4 years ago | 31 Dec 2024 | 1 year, 11 months ago | 31 Dec 2026 | in 22 days | Migration guide for PHP 8.2
+8.2 | 8 Dec 2022 | 4 years ago | 31 Dec 2024 | 1 year, 11 months ago | 31 Dec 2026 | in 21 days | Migration guide for PHP 8.2
 8.3 | 23 Nov 2023 | 3 years ago | 31 Dec 2025 | 11 months ago | 31 Dec 2027 | in 1 year | Migration guide for PHP 8.3
-8.4 | 21 Nov 2024 | 2 years ago | 31 Dec 2026 | in 22 days | 31 Dec 2028 | in 2 years | Migration guide for PHP 8.4
+8.4 | 21 Nov 2024 | 2 years ago | 31 Dec 2026 | in 21 days | 31 Dec 2028 | in 2 years | Migration guide for PHP 8.4
 8.5 | 20 Nov 2025 | 1 year ago | 31 Dec 2027 | in 1 year | 31 Dec 2029 | in 3 years | Migration guide for PHP 8.5
-8.6 | 19 Nov 2026 | 19 days ago | 31 Dec 2028 | in 2 years | 31 Dec 2030 | in 4 years | Migration guide for PHP 8.6
+8.6 | 19 Nov 2026 | 20 days ago | 31 Dec 2028 | in 2 years | 31 Dec 2030 | in 4 years | Migration guide for PHP 8.6
 Or, visualised as a calendar:
 Key
 Active support | A release that is being actively supported. Reported bugs and security issues are fixed and regular point releases are made.

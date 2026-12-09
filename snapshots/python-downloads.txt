@@ -1,9 +1,11 @@
 Looking for a specific release?
 Python releases by version number:
 Release version Release date Click for more
+Python 3.15.3 Dec. 8, 2026 Download Release notes
 Python 3.15.2 Oct. 25, 2026 Download Release notes
 Python 3.15.1 Oct. 21, 2026 Download Release notes
 Python 3.15.0 Oct. 9, 2026 Download Release notes
+Python 3.14.11 Dec. 8, 2026 Download Release notes
 Python 3.14.10 Oct. 25, 2026 Download Release notes
 Python 3.14.9 Oct. 21, 2026 Download Release notes
 Python 3.14.8 Sept. 30, 2026 Download Release notes
