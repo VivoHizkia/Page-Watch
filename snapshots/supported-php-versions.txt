@@ -5,7 +5,7 @@ Once the four years of support are completed, the branch reaches its end of life
 Currently Supported Versions
 Branch | Initial Release | Active Support Until | Security Support Until | Notes
 8.3 | 23 Nov 2023 | 3 years, 1 month ago | 31 Dec 2025 | 1 year ago | 31 Dec 2027 | in 11 months | Migration guide for PHP 8.3
-8.4 | 21 Nov 2024 | 2 years, 1 month ago | 31 Dec 2026 | midnight | 31 Dec 2028 | in 1 year, 11 months | Migration guide for PHP 8.4
+8.4 | 21 Nov 2024 | 2 years, 1 month ago | 31 Dec 2026 | 1 day ago | 31 Dec 2028 | in 1 year, 11 months | Migration guide for PHP 8.4
 8.5 | 20 Nov 2025 | 1 year, 1 month ago | 31 Dec 2027 | in 11 months | 31 Dec 2029 | in 2 years, 11 months | Migration guide for PHP 8.5
 8.6 | 19 Nov 2026 | 1 month ago | 31 Dec 2028 | in 1 year, 11 months | 31 Dec 2030 | in 3 years, 11 months | Migration guide for PHP 8.6
 Or, visualised as a calendar:
